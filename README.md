@@ -65,7 +65,9 @@
 
 ## 📈 GitHub Analytics
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=amlanpatnaik001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=amlanpatnaik001\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Stats"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=amlanpatnaik001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=amlanpatnaik001\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Stats"/>
+\</p>
 
 ---
 
@@ -73,17 +75,23 @@
 
 ### 🛰️ GIS & Telecom Engineering
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/QGIS-589632?style=for-the-badge\&logo=qgis\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge\&logo=esri\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AutoCAD%20LISP-E51050?style=for-the-badge&logo=autodesk&logoColor=white](https://img.shields.io/badge/AutoCAD%20LISP-E51050?style=for-the-badge\&logo=autodesk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MicroStation-0075A9?style=for-the-badge](https://img.shields.io/badge/MicroStation-0075A9?style=for-the-badge)"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/QGIS-589632?style=for-the-badge\&logo=qgis\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge\&logo=esri\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/AutoCAD%20LISP-E51050?style=for-the-badge&logo=autodesk&logoColor=white](https://img.shields.io/badge/AutoCAD%20LISP-E51050?style=for-the-badge\&logo=autodesk\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MicroStation-0075A9?style=for-the-badge](https://img.shields.io/badge/MicroStation-0075A9?style=for-the-badge)"/>
+\</p>
 
 ### 🤖 Automation & Development
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,postgresql,git,github,vscode,html,css,js,react](https://skillicons.dev/icons?i=python,postgresql,git,github,vscode,html,css,js,react)" /> \</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,postgresql,git,github,vscode,html,css,js,react](https://skillicons.dev/icons?i=python,postgresql,git,github,vscode,html,css,js,react)"/> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/PyQGIS-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/PyQGIS-589632?style=for-the-badge\&logo=qgis\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python%20Automation-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python%20Automation-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/QGIS%20Plugin%20Development-589632?style=for-the-badge&logo=qgis&logoColor=white](https://img.shields.io/badge/QGIS%20Plugin%20Development-589632?style=for-the-badge\&logo=qgis\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AutoLISP-CAD%20Automation-E51050?style=for-the-badge](https://img.shields.io/badge/AutoLISP-CAD%20Automation-E51050?style=for-the-badge)"/> \</p>
 
 ### 🗄️ Database & Spatial Data Management
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostGIS-Spatial%20Database-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostGIS-Spatial%20Database-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-Database%20Management-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-Database%20Management-4479A1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Database%20Administration-Administration-34495E?style=for-the-badge](https://img.shields.io/badge/Database%20Administration-Administration-34495E?style=for-the-badge)"/> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PostGIS-Spatial%20Database-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostGIS-Spatial%20Database-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-Database%20Management-4479A1?style=for-the-badge](https://img.shields.io/badge/SQL-Database%20Management-4479A1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Database%20Administration-34495E?style=for-the-badge](https://img.shields.io/badge/Database%20Administration-34495E?style=for-the-badge)"/> \</p>
 
 ---
 
@@ -110,4 +118,3 @@
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00C4FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0A192F,100:00C4FF\&height=120\&section=footer)" alt="Footer"/>
 
 \</div>
-
