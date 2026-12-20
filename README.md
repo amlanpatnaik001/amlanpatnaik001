@@ -36,23 +36,32 @@
 ---
 ## 👨‍💻 About Me
 
-<img align="right" alt="Coding" hspace="20" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">- 🛰 **Telecom & GIS Engineer** with hands-on experience in Telecom Infrastructure, GIS Mapping, AutoCAD, ArcGIS, QGIS & FTTX Permit Design.
-🛰 GIS & Telecom Automation Engineer specializing in automating GIS operations, Telecom workflows, and infrastructure design processes.
+<table>
+<tr>
+<td width="68%" valign="top">
 
-⚙️ Experienced in Python Automation, QGIS Plugin Development, and Custom GIS Tools to simplify complex workflows.
+🛰 **GIS & Telecom Automation Engineer** specializing in automating GIS operations, telecom workflows, and infrastructure design processes.
 
-🗺️ Working with QGIS, ArcGIS, PostgreSQL & PostGIS for spatial data management, database administration, and GIS solutions.
+⚙️ Experienced in **Python Automation, QGIS Plugin Development, and Custom GIS Tools**.
 
-💻 Skilled in AutoCAD LISP Development for CAD automation, drafting workflows, and telecom design optimization.
+🗺️ Working with **QGIS, ArcGIS, PostgreSQL & PostGIS** for spatial data management, database administration, and GIS solutions.
 
-🗄️ Interested in Database Administration, SQL Automation, and Spatial Database Management.
+💻 Developing **AutoCAD LISP** routines for CAD automation, drafting workflows, and telecom design optimization.
 
-🚀 Building custom plugins, automation scripts, and engineering tools that improve productivity and streamline real-world workflows.
+🗄️ Exploring **Database Administration, SQL Automation, and Spatial Database Management**.
+
+🚀 Building custom plugins, automation scripts, and engineering tools to simplify complex workflows and improve productivity.
 
 ☕ Coffee fuels my code. Curiosity drives my automation.
 
-"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."
----
+</td>
+<td width="32%" align="center" valign="middle">
+<img width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation">
+</td>
+</tr>
+</table>
+
+> **"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."**
 
 ## 📈 GitHub Analytics
 
