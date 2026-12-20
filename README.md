@@ -67,7 +67,7 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=A855F7&center=true&vCenter=true&width=850&lines=Building+Custom+QGIS+Plugins;Automating+GIS+%26+Telecom+Workflows;Developing+AutoCAD+LISP+Tools;Creating+PostgreSQL+%26+PostGIS+Solutions;Engineering+Smarter+GIS+Tools" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=A855F7&text=What%20I%20Build&fontSize=32&height=80&animation=twinkling&fontAlignY=55"/>
 </p>
 
 - 🗺️ **Custom QGIS Plugins** — GIS tools for attribute editing, spatial data management, and quality control.
