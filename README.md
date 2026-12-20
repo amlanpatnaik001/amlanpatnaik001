@@ -40,35 +40,41 @@
      src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
      alt="Developer coding animation"/>
 
-> 🛰️ **GIS & TELECOM ENGINEERING**
->
-> QGIS • ArcGIS • FTTX • Telecom Infrastructure
->
-> GIS mapping, spatial analysis, and telecom network design workflows.
+<p>
+  <img src="https://img.shields.io/badge/GIS%20%26%20Telecom-Engineering-589632?style=for-the-badge&logo=qgis&logoColor=white"/>
+</p>
 
-> ⚙️ **AUTOMATION & PLUGIN DEVELOPMENT**
->
-> Python • PyQGIS • Custom QGIS Plugins
->
-> Automating repetitive GIS operations, developing custom tools, and simplifying engineering workflows.
+**QGIS • ArcGIS • FTTX • Telecom Infrastructure**
 
-> 🗄️ **DATABASE & SPATIAL DATA MANAGEMENT**
->
-> PostgreSQL • PostGIS • SQL • Database Administration
->
-> Spatial database management, data validation, SQL automation, and database workflows.
+GIS mapping, spatial analysis, and telecom network design workflows.
 
-> 📐 **CAD & DRAFTING AUTOMATION**
->
-> AutoCAD • AutoLISP • MicroStation
->
-> Automated drafting, layout generation, dimensioning, and telecom design optimization.
+<p>
+  <img src="https://img.shields.io/badge/Automation-Python%20%26%20PyQGIS-A855F7?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+**Python • PyQGIS • Custom QGIS Plugins**
+
+Automating repetitive GIS operations, developing custom tools, and simplifying engineering workflows.
+
+<p>
+  <img src="https://img.shields.io/badge/Spatial%20Database-PostgreSQL%20%26%20PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+**PostgreSQL • PostGIS • SQL • Database Administration**
+
+Spatial database management, data validation, SQL automation, and database workflows.
+
+<p>
+  <img src="https://img.shields.io/badge/CAD%20Automation-AutoCAD%20LISP-E51050?style=for-the-badge&logo=autodesk&logoColor=white"/>
+</p>
+
+**AutoCAD • AutoLISP • MicroStation**
+
+Automated drafting, layout generation, dimensioning, and telecom design optimization.
 
 <br clear="right"/>
 
 ☕ Coffee fuels my code. Curiosity drives my automation.
-> **"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."**
-
 ---
 ---
 
