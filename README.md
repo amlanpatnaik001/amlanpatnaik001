@@ -36,31 +36,37 @@
 ---
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="68%" valign="top">
+<img align="right" width="270" hspace="15"
+     src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+     alt="Developer coding animation"/>
 
-🛰 **GIS & Telecom Automation Engineer** specializing in automating GIS operations, telecom workflows, and infrastructure design processes.
+> 🛰️ **GIS & TELECOM ENGINEERING**
+>
+> QGIS • ArcGIS • FTTX • Telecom Infrastructure
+>
+> GIS mapping, spatial analysis, and telecom network design workflows.
 
-⚙️ Experienced in **Python Automation, QGIS Plugin Development, and Custom GIS Tools**.
+> ⚙️ **AUTOMATION & PLUGIN DEVELOPMENT**
+>
+> Python • PyQGIS • Custom QGIS Plugins
+>
+> Automating repetitive GIS operations, developing custom tools, and simplifying engineering workflows.
 
-🗺️ Working with **QGIS, ArcGIS, PostgreSQL & PostGIS** for spatial data management, database administration, and GIS solutions.
+> 🗄️ **DATABASE & SPATIAL DATA MANAGEMENT**
+>
+> PostgreSQL • PostGIS • SQL • Database Administration
+>
+> Spatial database management, data validation, SQL automation, and database workflows.
 
-💻 Developing **AutoCAD LISP** routines for CAD automation, drafting workflows, and telecom design optimization.
+> 📐 **CAD & DRAFTING AUTOMATION**
+>
+> AutoCAD • AutoLISP • MicroStation
+>
+> Automated drafting, layout generation, dimensioning, and telecom design optimization.
 
-🗄️ Exploring **Database Administration, SQL Automation, and Spatial Database Management**.
-
-🚀 Building custom plugins, automation scripts, and engineering tools to simplify complex workflows and improve productivity.
+<br clear="right"/>
 
 ☕ Coffee fuels my code. Curiosity drives my automation.
-
-</td>
-<td width="32%" align="center" valign="middle">
-<img width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation">
-</td>
-</tr>
-</table>
-
 > **"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."**
 
 ---
