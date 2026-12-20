@@ -96,7 +96,12 @@
 
 ## 📊 Contribution Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=amlanpatnaik001&theme=tokyo-night)](https://github.com/amlanpatnaik001)
+
+## 📊 Contribution Graph
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=amlanpatnaik001&theme=tokyo-night&hide_border=true&area=true)](https://github.com/amlanpatnaik001)
+
+
 
 ---
 
