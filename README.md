@@ -37,13 +37,21 @@
 ## 👨‍💻 About Me
 
 <img align="right" alt="Coding" hspace="20" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">- 🛰 **Telecom & GIS Engineer** with hands-on experience in Telecom Infrastructure, GIS Mapping, AutoCAD, ArcGIS, QGIS & FTTX Permit Design.
-- 💻 Passionate about building modern **Full Stack (MERN)** applications.
-- 📊 Skilled in **Power BI, SQL & Python** for analytics and automation.
-- 🚀 Building real-world projects while continuously improving my development skills.
-- ☕ Coffee fuels my code. Curiosity fuels my growth.
+🛰 GIS & Telecom Automation Engineer specializing in automating GIS operations, Telecom workflows, and infrastructure design processes.
 
-> **"Engineering telecom networks today. Building modern web experiences for tomorrow."**
+⚙️ Experienced in Python Automation, QGIS Plugin Development, and Custom GIS Tools to simplify complex workflows.
 
+🗺️ Working with QGIS, ArcGIS, PostgreSQL & PostGIS for spatial data management, database administration, and GIS solutions.
+
+💻 Skilled in AutoCAD LISP Development for CAD automation, drafting workflows, and telecom design optimization.
+
+🗄️ Interested in Database Administration, SQL Automation, and Spatial Database Management.
+
+🚀 Building custom plugins, automation scripts, and engineering tools that improve productivity and streamline real-world workflows.
+
+☕ Coffee fuels my code. Curiosity drives my automation.
+
+"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."
 ---
 
 ## 📈 GitHub Analytics
