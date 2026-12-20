@@ -63,6 +63,20 @@
 
 > **"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."**
 
+---
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=A855F7&text=What%20I%20Build&fontSize=32&height=80&animation=twinkling&fontAlignY=55"/>
+</p>
+
+- 🗺️ **Custom QGIS Plugins** — GIS tools for attribute editing, spatial data management, and quality control.
+- ⚙️ **GIS & Telecom Automation** — Python and PyQGIS tools to automate repetitive engineering workflows.
+- 📡 **Telecom Engineering Solutions** — FTTX design workflows, network data validation, and infrastructure automation.
+- 📐 **AutoCAD LISP Tools** — Automated drafting, layout generation, dimensioning, and CAD workflows.
+- 🗄️ **Spatial Database Solutions** — PostgreSQL, PostGIS, SQL automation, and database management.
+---
+
 ## 📈 GitHub Analytics
 
 <p align="center">
@@ -93,10 +107,20 @@
 </p>
 
 ---
+---
 
-## 📊 Contribution Graph
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00C4FF&text=Currently%20Working%20On&fontSize=32&height=80&animation=twinkling&fontAlignY=55"/>
+</p>
 
+- 🔧 Developing and refining custom QGIS plugins.
+- 🐍 Expanding Python & PyQGIS automation tools.
+- 📐 Building AutoCAD LISP routines for drafting and layout automation.
+- 🗄️ Improving PostgreSQL & PostGIS database workflows.
+- 📡 Developing smarter GIS & Telecom quality-control and validation tools.
 
+---
+---
 ## 📊 Contribution Graph
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=amlanpatnaik001&theme=tokyo-night&hide_border=true&area=true)](https://github.com/amlanpatnaik001)
