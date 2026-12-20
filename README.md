@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:0F172A&height=180&section=header&text=Amlan%20Patnaik&fontSize=42&fontColor=e9d5ff&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=00C4FF&center=true&vCenter=true&width=700&lines=Telecom+%26+GIS+Engineer;Building+Modern+Web+Applications;Power+BI+%7C+Python+%7C+SQL;React+%7C+Node.js+%7C+MongoDB;Always+Learning.+Always+Building."/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=00C4FF&center=true&vCenter=true&width=950&lines=GIS+%26+Telecom+Automation+Engineer;Automating+GIS+%26+Telecom+Workflows;QGIS+Plugin+Development+%7C+Python+Automation;PostgreSQL+%7C+PostGIS+%7C+Database+Administration;AutoCAD+LISP+%7C+CAD+Automation;Building+Tools+That+Make+Workflows+Smarter."/>
 
 
 <br>
