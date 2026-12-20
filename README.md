@@ -119,6 +119,6 @@
 
 *"Automating GIS & Telecom workflows. Building smarter tools. Engineering better solutions."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00C4FF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:00C4FF&height=120&section=footer"/>
 
 </div>
