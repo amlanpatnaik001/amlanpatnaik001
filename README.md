@@ -137,11 +137,6 @@ Automated drafting, layout generation, dimensioning, and telecom design optimiza
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=amlanpatnaik001&theme=tokyo-night&hide_border=true&area=true)](https://github.com/amlanpatnaik001)
 
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak"/>
-</p>
-
-
 
 ---
 
