@@ -93,7 +93,7 @@ Automated drafting, layout generation, dimensioning, and telecom design optimiza
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=amlanpatnaik001&theme=tokyonight&hide_border=true&v=20261231"
+    src="https://streak-stats.demolab.com?user=amlanpatnaik001&theme=tokyonight&hide_border=true&v=20270101"
     alt="GitHub Streak"
   />
 </p>
